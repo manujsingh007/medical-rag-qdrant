@@ -1,0 +1,58 @@
+# docker compose up --build
+#   qdrant  -> vector database (dashboard: http://localhost:6333/dashboard)
+#   ingest  -> downloads MedlinePlus XML and builds the index once, then exits
+#   api     -> FastAPI on http://localhost:8000 (docs at /docs)
+#   ui      -> Streamlit on http://localhost:8501
+
+x-app: &app
+  build: .
+  image: medical-rag-qdrant:latest
+  env_file:
+    - path: .env
+      required: false
+  environment:
+    QDRANT_LOCATION: http://qdrant:6333
+    EMBEDDING_CACHE_DIR: /cache
+  volumes:
+    - model-cache:/cache
+    - medline-data:/app/data/raw
+
+services:
+  qdrant:
+    image: qdrant/qdrant:latest
+    ports:
+      - "6333:6333"
+    volumes:
+      - qdrant-storage:/qdrant/storage
+
+  ingest:
+    <<: *app
+    command: ["medrag-ingest", "--skip-if-exists"]
+    depends_on:
+      - qdrant
+    restart: "no"
+
+  api:
+    <<: *app
+    command: ["uvicorn", "medrag.api:app", "--host", "0.0.0.0", "--port", "8000"]
+    ports:
+      - "8000:8000"
+    depends_on:
+      ingest:
+        condition: service_completed_successfully
+
+  ui:
+    <<: *app
+    command:
+      ["streamlit", "run", "src/medrag/ui.py", "--server.address", "0.0.0.0", "--server.port", "8501"]
+    environment:
+      API_URL: http://api:8000
+    ports:
+      - "8501:8501"
+    depends_on:
+      - api
+
+volumes:
+  qdrant-storage:
+  model-cache:
+  medline-data:

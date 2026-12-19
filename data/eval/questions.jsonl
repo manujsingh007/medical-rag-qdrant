@@ -1,0 +1,37 @@
+{"question": "What causes a throbbing one-sided headache with nausea and sensitivity to light?", "expected_titles": ["Migraine"]}
+{"question": "Why does my blood sugar stay high even though my body still makes insulin?", "expected_titles": ["Diabetes Type 2"]}
+{"question": "What reading counts as too high for the pressure in my arteries, and how can I bring it down?", "expected_titles": ["High Blood Pressure"]}
+{"question": "My child wheezes and gets short of breath after running. What could it be?", "expected_titles": ["Asthma", "Asthma in Children"]}
+{"question": "What are the warning signs of a blocked artery to the heart, like chest pain spreading to the arm?", "expected_titles": ["Heart Attack"]}
+{"question": "Someone's face is drooping and their speech is suddenly slurred. What is happening?", "expected_titles": ["Stroke"]}
+{"question": "I feel tired and look pale because I don't have enough red blood cells.", "expected_titles": ["Anemia", "Iron Deficiency Anemia"]}
+{"question": "Why do bones become thin and break easily in older women?", "expected_titles": ["Osteoporosis"]}
+{"question": "I have felt sad and lost interest in everything for several weeks.", "expected_titles": ["Depression"]}
+{"question": "I have trouble falling asleep and keep waking up during the night.", "expected_titles": ["Insomnia", "Sleep Disorders"]}
+{"question": "Sudden painful swelling in the big toe joint caused by uric acid crystals", "expected_titles": ["Gout"]}
+{"question": "Sharp pain in my side and back from hard deposits passing through the urinary tract", "expected_titles": ["Kidney Stones"]}
+{"question": "Pain that starts near the belly button and moves to the lower right side of the abdomen", "expected_titles": ["Appendicitis"]}
+{"question": "My small intestine gets damaged when I eat bread, pasta or other foods with gluten.", "expected_titles": ["Celiac Disease"]}
+{"question": "I got a bull's-eye shaped rash after a tick bit me while hiking.", "expected_titles": ["Lyme Disease"]}
+{"question": "Painful blistering rash on one side of the body in an adult who had chickenpox as a child", "expected_titles": ["Shingles"]}
+{"question": "Very contagious childhood illness with high fever and red rash that the MMR vaccine prevents", "expected_titles": ["Measles"]}
+{"question": "Bacterial lung infection spread through the air that causes a long cough, sometimes with blood", "expected_titles": ["Tuberculosis"]}
+{"question": "Infection that inflames the air sacs in one or both lungs", "expected_titles": ["Pneumonia"]}
+{"question": "Brain injury after a blow to the head during a football game", "expected_titles": ["Concussion", "Head Injuries", "Traumatic Brain Injury"]}
+{"question": "My skin is red and painful after spending too long at the beach without protection.", "expected_titles": ["Sunburn"]}
+{"question": "Getting sick with vomiting and diarrhea after eating contaminated chicken", "expected_titles": ["Foodborne Illness"]}
+{"question": "Stomach acid keeps flowing back into my esophagus and burns my chest.", "expected_titles": ["GERD", "Heartburn"]}
+{"question": "Underactive gland in the neck causing weight gain, tiredness and feeling cold", "expected_titles": ["Hypothyroidism"]}
+{"question": "Cartilage in my knee is wearing down with age and the joint feels stiff.", "expected_titles": ["Osteoarthritis"]}
+{"question": "Autoimmune disease where the immune system attacks the joints on both sides of the body", "expected_titles": ["Rheumatoid Arthritis"]}
+{"question": "Losing more fluid than I take in, with dark urine and dizziness on a hot day", "expected_titles": ["Dehydration"]}
+{"question": "Sneezing and itchy eyes every spring because of pollen", "expected_titles": ["Hay Fever", "Allergy"]}
+{"question": "Numbness and tingling in my fingers from a squeezed nerve in the wrist", "expected_titles": ["Carpal Tunnel Syndrome"]}
+{"question": "The lens of my eye has become cloudy and my vision is blurry.", "expected_titles": ["Cataract"]}
+{"question": "It burns when I pee and I need to go all the time.", "expected_titles": ["Urinary Tract Infections"]}
+{"question": "A virus spread through blood that inflames the liver and can be cured with antiviral medicines", "expected_titles": ["Hepatitis C"]}
+{"question": "Runny nose, scratchy throat and sneezing from a mild virus", "expected_titles": ["Common Cold"]}
+{"question": "Silvery scaly patches on my elbows and knees that itch", "expected_titles": ["Psoriasis"]}
+{"question": "Constant worry and nervousness that get in the way of daily life", "expected_titles": ["Anxiety"]}
+{"question": "Waxy fat in the blood that can build up and clog arteries", "expected_titles": ["Cholesterol"]}
+{"question": "Fever, body aches and cough from a seasonal virus that spreads every winter", "expected_titles": ["Flu"]}

@@ -1,0 +1,324 @@
+{
+  "n_questions": 36,
+  "skipped_not_in_corpus": [
+    "My skin is red and painful after spending too long at the beach without protection."
+  ],
+  "metrics": {
+    "dense": {
+      "hit@1": 0.5277777777777778,
+      "hit@3": 0.8333333333333334,
+      "hit@5": 0.8888888888888888,
+      "mrr": 0.6806327160493827
+    },
+    "bm25": {
+      "hit@1": 0.3888888888888889,
+      "hit@3": 0.75,
+      "hit@5": 0.8333333333333334,
+      "mrr": 0.5780864197530864
+    }
+  },
+  "per_question": [
+    {
+      "question": "What causes a throbbing one-sided headache with nausea and sensitivity to light?",
+      "expected": [
+        "Migraine"
+      ],
+      "dense": 1,
+      "bm25": 1
+    },
+    {
+      "question": "Why does my blood sugar stay high even though my body still makes insulin?",
+      "expected": [
+        "Diabetes Type 2"
+      ],
+      "dense": 9,
+      "bm25": null
+    },
+    {
+      "question": "What reading counts as too high for the pressure in my arteries, and how can I bring it down?",
+      "expected": [
+        "High Blood Pressure"
+      ],
+      "dense": 1,
+      "bm25": 3
+    },
+    {
+      "question": "My child wheezes and gets short of breath after running. What could it be?",
+      "expected": [
+        "Asthma",
+        "Asthma in Children"
+      ],
+      "dense": 1,
+      "bm25": 6
+    },
+    {
+      "question": "What are the warning signs of a blocked artery to the heart, like chest pain spreading to the arm?",
+      "expected": [
+        "Heart Attack"
+      ],
+      "dense": 1,
+      "bm25": 5
+    },
+    {
+      "question": "Someone's face is drooping and their speech is suddenly slurred. What is happening?",
+      "expected": [
+        "Stroke"
+      ],
+      "dense": null,
+      "bm25": 1
+    },
+    {
+      "question": "I feel tired and look pale because I don't have enough red blood cells.",
+      "expected": [
+        "Anemia",
+        "Iron Deficiency Anemia"
+      ],
+      "dense": 1,
+      "bm25": 3
+    },
+    {
+      "question": "Why do bones become thin and break easily in older women?",
+      "expected": [
+        "Osteoporosis"
+      ],
+      "dense": 1,
+      "bm25": 1
+    },
+    {
+      "question": "I have felt sad and lost interest in everything for several weeks.",
+      "expected": [
+        "Depression"
+      ],
+      "dense": 2,
+      "bm25": 2
+    },
+    {
+      "question": "I have trouble falling asleep and keep waking up during the night.",
+      "expected": [
+        "Insomnia",
+        "Sleep Disorders"
+      ],
+      "dense": 1,
+      "bm25": 1
+    },
+    {
+      "question": "Sudden painful swelling in the big toe joint caused by uric acid crystals",
+      "expected": [
+        "Gout"
+      ],
+      "dense": 1,
+      "bm25": 1
+    },
+    {
+      "question": "Sharp pain in my side and back from hard deposits passing through the urinary tract",
+      "expected": [
+        "Kidney Stones"
+      ],
+      "dense": 3,
+      "bm25": 2
+    },
+    {
+      "question": "Pain that starts near the belly button and moves to the lower right side of the abdomen",
+      "expected": [
+        "Appendicitis"
+      ],
+      "dense": 2,
+      "bm25": 4
+    },
+    {
+      "question": "My small intestine gets damaged when I eat bread, pasta or other foods with gluten.",
+      "expected": [
+        "Celiac Disease"
+      ],
+      "dense": 1,
+      "bm25": 2
+    },
+    {
+      "question": "I got a bull's-eye shaped rash after a tick bit me while hiking.",
+      "expected": [
+        "Lyme Disease"
+      ],
+      "dense": 1,
+      "bm25": 1
+    },
+    {
+      "question": "Painful blistering rash on one side of the body in an adult who had chickenpox as a child",
+      "expected": [
+        "Shingles"
+      ],
+      "dense": 2,
+      "bm25": 1
+    },
+    {
+      "question": "Very contagious childhood illness with high fever and red rash that the MMR vaccine prevents",
+      "expected": [
+        "Measles"
+      ],
+      "dense": 1,
+      "bm25": 1
+    },
+    {
+      "question": "Bacterial lung infection spread through the air that causes a long cough, sometimes with blood",
+      "expected": [
+        "Tuberculosis"
+      ],
+      "dense": 10,
+      "bm25": 2
+    },
+    {
+      "question": "Infection that inflames the air sacs in one or both lungs",
+      "expected": [
+        "Pneumonia"
+      ],
+      "dense": 4,
+      "bm25": 4
+    },
+    {
+      "question": "Brain injury after a blow to the head during a football game",
+      "expected": [
+        "Concussion",
+        "Head Injuries",
+        "Traumatic Brain Injury"
+      ],
+      "dense": 1,
+      "bm25": 1
+    },
+    {
+      "question": "Getting sick with vomiting and diarrhea after eating contaminated chicken",
+      "expected": [
+        "Foodborne Illness"
+      ],
+      "dense": 1,
+      "bm25": 9
+    },
+    {
+      "question": "Stomach acid keeps flowing back into my esophagus and burns my chest.",
+      "expected": [
+        "GERD",
+        "Heartburn"
+      ],
+      "dense": 1,
+      "bm25": 3
+    },
+    {
+      "question": "Underactive gland in the neck causing weight gain, tiredness and feeling cold",
+      "expected": [
+        "Hypothyroidism"
+      ],
+      "dense": 1,
+      "bm25": 1
+    },
+    {
+      "question": "Cartilage in my knee is wearing down with age and the joint feels stiff.",
+      "expected": [
+        "Osteoarthritis"
+      ],
+      "dense": 4,
+      "bm25": 3
+    },
+    {
+      "question": "Autoimmune disease where the immune system attacks the joints on both sides of the body",
+      "expected": [
+        "Rheumatoid Arthritis"
+      ],
+      "dense": 2,
+      "bm25": null
+    },
+    {
+      "question": "Losing more fluid than I take in, with dark urine and dizziness on a hot day",
+      "expected": [
+        "Dehydration"
+      ],
+      "dense": 1,
+      "bm25": 1
+    },
+    {
+      "question": "Sneezing and itchy eyes every spring because of pollen",
+      "expected": [
+        "Hay Fever",
+        "Allergy"
+      ],
+      "dense": 1,
+      "bm25": 1
+    },
+    {
+      "question": "Numbness and tingling in my fingers from a squeezed nerve in the wrist",
+      "expected": [
+        "Carpal Tunnel Syndrome"
+      ],
+      "dense": 1,
+      "bm25": 1
+    },
+    {
+      "question": "The lens of my eye has become cloudy and my vision is blurry.",
+      "expected": [
+        "Cataract"
+      ],
+      "dense": 2,
+      "bm25": 2
+    },
+    {
+      "question": "It burns when I pee and I need to go all the time.",
+      "expected": [
+        "Urinary Tract Infections"
+      ],
+      "dense": 3,
+      "bm25": null
+    },
+    {
+      "question": "A virus spread through blood that inflames the liver and can be cured with antiviral medicines",
+      "expected": [
+        "Hepatitis C"
+      ],
+      "dense": 3,
+      "bm25": 1
+    },
+    {
+      "question": "Runny nose, scratchy throat and sneezing from a mild virus",
+      "expected": [
+        "Common Cold"
+      ],
+      "dense": 8,
+      "bm25": 2
+    },
+    {
+      "question": "Silvery scaly patches on my elbows and knees that itch",
+      "expected": [
+        "Psoriasis"
+      ],
+      "dense": 2,
+      "bm25": 2
+    },
+    {
+      "question": "Constant worry and nervousness that get in the way of daily life",
+      "expected": [
+        "Anxiety"
+      ],
+      "dense": 1,
+      "bm25": null
+    },
+    {
+      "question": "Waxy fat in the blood that can build up and clog arteries",
+      "expected": [
+        "Cholesterol"
+      ],
+      "dense": 3,
+      "bm25": 2
+    },
+    {
+      "question": "Fever, body aches and cough from a seasonal virus that spreads every winter",
+      "expected": [
+        "Flu"
+      ],
+      "dense": 3,
+      "bm25": 2
+    }
+  ],
+  "mrr_diff_dense_minus_bm25": {
+    "point": 0.1025462962962963,
+    "ci95": [
+      -0.0404320987654321,
+      0.2513888888888889
+    ]
+  }
+}

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Small hand-written sample in the MedlinePlus health topic XML format, for tests only. -->
+<health-topics total="6" date-generated="12/19/2026 10:00:00">
+  <health-topic title="Migraine" url="https://medlineplus.gov/migraine.html" id="101" language="English" date-created="01/01/2003">
+    <also-called>Sick headache</also-called>
+    <full-summary>&lt;p&gt;A migraine is a type of headache that often causes throbbing pain on one side of the head, together with nausea and sensitivity to light and sound.&lt;/p&gt;&lt;p&gt;Common triggers include:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Stress&lt;/li&gt;&lt;li&gt;Lack of sleep&lt;/li&gt;&lt;li&gt;Skipping meals&lt;/li&gt;&lt;/ul&gt;</full-summary>
+    <group url="https://medlineplus.gov/brainandnerves.html" id="14">Brain and Nerves</group>
+    <mesh-heading><descriptor id="D008881">Migraine Disorders</descriptor></mesh-heading>
+    <language-mapped-topic url="https://medlineplus.gov/spanish/migraine.html" id="201" language="Spanish">Migraña</language-mapped-topic>
+  </health-topic>
+  <health-topic title="Gout" url="https://medlineplus.gov/gout.html" id="102" language="English" date-created="01/01/2003">
+    <full-summary><p>Gout is a form of arthritis. Uric acid crystals build up in a joint, often the big toe, and cause sudden attacks of pain, redness and swelling.</p><p>Medicines and changes in diet can help prevent new attacks.</p></full-summary>
+    <group url="https://medlineplus.gov/bonesjointsandmuscles.html" id="2">Bones, Joints and Muscles</group>
+    <see-reference>Podagra</see-reference>
+  </health-topic>
+  <health-topic title="Asthma" url="https://medlineplus.gov/asthma.html" id="103" language="English" date-created="01/01/2003">
+    <full-summary>&lt;p&gt;Asthma is a long-term disease of the airways in the lungs. The airways swell and narrow, which causes wheezing, coughing, chest tightness and shortness of breath, often during exercise or at night.&lt;/p&gt;</full-summary>
+  </health-topic>
+  <health-topic title="Kidney Stones" url="https://medlineplus.gov/kidneystones.html" id="104" language="English" date-created="01/01/2003">
+    <also-called>Renal calculi</also-called>
+    <full-summary>&lt;p&gt;A kidney stone is a hard piece of material that forms in the kidney from minerals in the urine. A stone moving through the urinary tract can cause sharp pain in the side and back.&lt;/p&gt;&lt;p&gt;Drinking plenty of water helps prevent new stones.&lt;/p&gt;</full-summary>
+  </health-topic>
+  <health-topic title="Migraña" url="https://medlineplus.gov/spanish/migraine.html" id="201" language="Spanish" date-created="01/01/2003">
+    <full-summary>&lt;p&gt;La migraña es un tipo de dolor de cabeza.&lt;/p&gt;</full-summary>
+  </health-topic>
+  <health-topic title="Empty Topic" url="https://medlineplus.gov/empty.html" id="105" language="English" date-created="01/01/2003">
+  </health-topic>
+</health-topics>

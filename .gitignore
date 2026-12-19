@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.env
+
+# downloaded data and local indexes
+data/raw/
+data/qdrant/
+*.part
+
+# local editor files
+.DS_Store
+.vscode/
+CLAUDE.md
+.claude/
